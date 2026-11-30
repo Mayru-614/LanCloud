@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 
 import 'package:material_ui/material_ui.dart' hide Icons;
 import 'package:flutter/foundation.dart' show listEquals, visibleForTesting;
@@ -259,7 +260,7 @@ ThemeData buildLanCloudTheme({
     navigationBarTheme: NavigationBarThemeData(
       height: 64,
       elevation: 0,
-      backgroundColor: scheme.surface.withValues(alpha: 0.92),
+      backgroundColor: scheme.surface.withValues(alpha: 0.58),
       indicatorColor: scheme.secondaryContainer,
     ),
     floatingActionButtonTheme: const FloatingActionButtonThemeData(
@@ -1444,7 +1445,30 @@ class _RootShellState extends ConsumerState<RootShell>
                               viewPadding: MediaQuery.of(context).viewPadding
                                   .copyWith(top: 0, bottom: 0),
                             ),
-                            child: navBar,
+                            child: ClipRRect(
+                              borderRadius: BorderRadius.circular(32),
+                              child: BackdropFilter(
+                                filter: ui.ImageFilter.blur(
+                                  sigmaX: 18,
+                                  sigmaY: 18,
+                                ),
+                                child: DecoratedBox(
+                                  decoration: BoxDecoration(
+                                    color: scheme.surface.withValues(
+                                      alpha: 0.22,
+                                    ),
+                                    border: Border.all(
+                                      color: scheme.onSurface.withValues(
+                                        alpha: 0.12,
+                                      ),
+                                      width: 0.8,
+                                    ),
+                                    borderRadius: BorderRadius.circular(32),
+                                  ),
+                                  child: navBar,
+                                ),
+                              ),
+                            ),
                           )
                         : navBar,
                   ),

@@ -20,6 +20,9 @@ typedef ThemeColorSelection = ({bool dynamicColor, int? seed});
 String themeSeedLabel(AppLocalizations l10n, int seed) => switch (seed) {
   0xFF2E6BE6 => l10n.classicBlue,
   0xFF00897B => l10n.teal,
+  0xFF81739A => '雾紫玻璃',
+  0xFFB8B2C9 => '月白玻璃',
+  0xFF75677F => '烟紫玻璃',
   0xFF7B4DFF => l10n.violet,
   0xFFE5533D => l10n.vermilion,
   0xFF3F7D20 => l10n.olive,
@@ -61,6 +64,9 @@ Future<ThemeColorSelection?> showThemeColorPicker(
   final presets = <int, String>{
     0xFF2E6BE6: l10n.classicBlue,
     0xFF00897B: l10n.teal,
+    0xFF81739A: '雾紫玻璃',
+    0xFFB8B2C9: '月白玻璃',
+    0xFF75677F: '烟紫玻璃',
     0xFF7B4DFF: l10n.violet,
     0xFFE5533D: l10n.vermilion,
     0xFF3F7D20: l10n.olive,

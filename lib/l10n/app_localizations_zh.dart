@@ -2027,7 +2027,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get logout => '退出登录';
 
   @override
-  String get appName => '蓝云';
+  String get appName => '紫云';
 
   @override
   String get appBuildDebug => 'Debug';
@@ -2916,7 +2916,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get firstRunWelcome => '欢迎使用蓝云';
+  String get firstRunWelcome => '欢迎使用紫云';
 
   @override
   String get firstRunMessage => '使用前请先阅读并同意《用户协议》与《隐私政策》。';

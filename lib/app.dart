@@ -89,7 +89,7 @@ ThemeData withResponsiveSnackBarWidth(ThemeData theme, double viewportWidth) {
 class LanCloudApp extends ConsumerStatefulWidget {
   const LanCloudApp({super.key});
 
-  static const seed = Color(0xFF2E6BE6);
+  static const seed = Color(0xFF81739A);
 
   @override
   ConsumerState<LanCloudApp> createState() => _LanCloudAppState();
@@ -256,7 +256,12 @@ ThemeData buildLanCloudTheme({
     ),
     // MD3 扁平化：控件统一去阴影
     cardTheme: const CardThemeData(elevation: 0),
-    navigationBarTheme: const NavigationBarThemeData(elevation: 0),
+    navigationBarTheme: NavigationBarThemeData(
+      height: 64,
+      elevation: 0,
+      backgroundColor: scheme.surface.withValues(alpha: 0.92),
+      indicatorColor: scheme.secondaryContainer,
+    ),
     floatingActionButtonTheme: const FloatingActionButtonThemeData(
       elevation: 0,
       focusElevation: 0,

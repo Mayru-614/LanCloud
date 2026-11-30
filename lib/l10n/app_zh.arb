@@ -1278,7 +1278,7 @@
   "shareInvalid": "该分享已失效（已取消或删除）",
   "fileInvalid": "文件已失效",
   "logout": "退出登录",
-  "appName": "蓝云",
+  "appName": "紫云",
   "appBuildDebug": "Debug",
   "appBuildProfile": "Profile",
   "appBuildRelease": "Release",
@@ -1797,7 +1797,7 @@
       }
     }
   },
-  "firstRunWelcome": "欢迎使用蓝云",
+  "firstRunWelcome": "欢迎使用紫云",
   "firstRunMessage": "使用前请先阅读并同意《用户协议》与《隐私政策》。",
   "agreeAndContinue": "下一步",
   "disagreeAndExit": "不同意并退出",

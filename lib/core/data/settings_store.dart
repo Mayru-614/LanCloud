@@ -83,7 +83,7 @@ class SettingsStore {
   /// 用户是否手动设置过动态取色。false 表示还没选过：
   /// 启动时若设备支持会自动开启（见 AppStartup.initialize）。
   bool dynamicColorChosen = false;
-  int themeSeed = 0xFF2E6BE6;
+  int themeSeed = 0xFF81739A;
   int requestInterval = 100;
   int maxUploads = 1;
   int maxDownloads = 3;
@@ -199,7 +199,7 @@ class SettingsStore {
     oledBlack = prefs.getBool(_keyOled) ?? false;
     dynamicColor = prefs.getBool(_keyDynamicColor) ?? false;
     dynamicColorChosen = prefs.getBool(_keyDynamicColorChosen) ?? false;
-    themeSeed = prefs.getInt(_keySeed) ?? 0xFF2E6BE6;
+    themeSeed = prefs.getInt(_keySeed) ?? 0xFF81739A;
     requestInterval = prefs.getInt(_keyInterval) ?? 100;
     maxUploads = prefs.getInt(_keyMaxUp) ?? 1;
     maxDownloads = prefs.getInt(_keyMaxDown) ?? 3;

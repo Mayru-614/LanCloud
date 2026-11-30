@@ -238,7 +238,7 @@ ThemeData buildLanCloudTheme({
       scrolledUnderElevation: 0,
       backgroundColor: (brightness == Brightness.dark && oledDark)
           ? Colors.black
-          : null,
+          : scheme.surface.withValues(alpha: 0.72),
       systemOverlayStyle: SystemUiOverlayStyle(
         statusBarColor: Colors.transparent,
         statusBarIconBrightness: brightness == Brightness.dark
@@ -247,6 +247,18 @@ ThemeData buildLanCloudTheme({
         statusBarBrightness: brightness == Brightness.dark
             ? Brightness.dark
             : Brightness.light,
+      ),
+    ),
+    dialogTheme: DialogThemeData(
+      backgroundColor: scheme.surface.withValues(alpha: 0.92),
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(24),
+        side: BorderSide(
+          color: scheme.onSurface.withValues(alpha: 0.10),
+          width: 0.8,
+        ),
       ),
     ),
     snackBarTheme: const SnackBarThemeData(

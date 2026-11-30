@@ -6,6 +6,9 @@ name: "CI: Android"
 on:
   workflow_call:
   workflow_dispatch:
+  push:
+    branches:
+      - ziyun-liquid-glass
 
 permissions:
   contents: read

@@ -292,10 +292,10 @@ class M3eFloatingNavigationBar extends StatelessWidget {
   }) : assert(items.length > 0),
        assert(selectedIndex >= 0 && selectedIndex < items.length);
 
-  static const double containerHeight = 64;
+  static const double containerHeight = 58;
 
-  static const double _tabHeight = 48;
-  static const double _horizontalPadding = 8;
+  static const double _tabHeight = 44;
+  static const double _horizontalPadding = 6;
   static const double _minimumTabWidth = 48;
 
   final List<M3eShellNavigationItem> items;

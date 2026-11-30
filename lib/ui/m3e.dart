@@ -336,7 +336,14 @@ class M3eFloatingNavigationBar extends StatelessWidget {
           return core.M3EHorizontalFloatingToolbar(
             expanded: true,
             decoration: core.M3EFloatingToolbarDecoration(
-              colors: core.M3EFloatingToolbarDefaults.standardColors(context),
+              colors: core.M3EFloatingToolbarColors(
+                toolbarContainerColor: scheme.surface.withValues(alpha: 0.34),
+                toolbarContentColor: scheme.onSurface,
+                fabContainerColor: scheme.secondaryContainer.withValues(
+                  alpha: 0.72,
+                ),
+                fabContentColor: scheme.onSecondaryContainer,
+              ),
               contentPadding: const EdgeInsets.symmetric(
                 horizontal: _horizontalPadding,
               ),

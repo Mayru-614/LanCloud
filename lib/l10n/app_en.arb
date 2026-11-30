@@ -885,7 +885,7 @@
   "shareInvalid": "This share is no longer available (canceled or deleted)",
   "fileInvalid": "This file is no longer available",
   "logout": "Log out",
-  "appName": "LanCloud",
+  "appName": "Ziyun",
   "appBuildDebug": "Debug",
   "appBuildProfile": "Profile",
   "appBuildRelease": "Release",
@@ -1404,7 +1404,7 @@
       }
     }
   },
-  "firstRunWelcome": "Welcome to LanCloud",
+  "firstRunWelcome": "Welcome to Ziyun",
   "firstRunMessage": "Please read and accept the Terms of Service and Privacy Policy before continuing.",
   "agreeAndContinue": "Next",
   "disagreeAndExit": "Decline and exit",

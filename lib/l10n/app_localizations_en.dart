@@ -2109,7 +2109,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get logout => 'Log out';
 
   @override
-  String get appName => 'LanCloud';
+  String get appName => 'Ziyun';
 
   @override
   String get appBuildDebug => 'Debug';
@@ -3049,7 +3049,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get firstRunWelcome => 'Welcome to LanCloud';
+  String get firstRunWelcome => 'Welcome to Ziyun';
 
   @override
   String get firstRunMessage =>
